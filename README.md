@@ -234,21 +234,21 @@ Ask questions about uploaded PDFs and get answers with source citations.
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=rushikesh254&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A855F7" width="60%" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=rushikesh254&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A855F7" width="60%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rushikesh254&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub profile trophies" />
+  <img src="https://github-profile-trophy-unserori.vercel.app/?username=rushikesh254&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub profile trophies" />
 </p>
 
 <p align="center">
   <a href="https://github.com/rushikesh254">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rushikesh254&theme=tokyo-night&bg_color=0D1117&color=8B5CF6&line=A855F7&point=C4B5FD&area=true&area_color=6366F1&hide_border=true" alt="Rushikesh's GitHub contribution activity" />
+    <img src="./assets/github-activity.svg" alt="Rushikesh's GitHub contribution activity" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rushikesh254/rushikesh254/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <img src="./assets/github-snake-dark.svg" alt="GitHub contribution snake animation" />
 </p>
 
 <br/>
